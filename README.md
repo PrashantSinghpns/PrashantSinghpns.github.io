@@ -1,49 +1,42 @@
-# Prashant Singh
+# Hi, I'm Prashant Singh
 
-**Associate Software engineer focused on applied machine learning, computer vision, and model deployment.**
+**Python developer working across backend APIs and applied machine learning.**
+B.Tech in Electronics and Communication Engineering (2025). I build tested, containerised Python services and ML pipelines, and I've shipped computer vision on Raspberry Pi/Linux in industry. Open to **Python developer, AI/ML and computer vision roles**.
 
-I build Python ML workflows and camera-based inference systems, drawing on internship experience with Raspberry Pi/Linux, OpenCV, YOLO, and hardware-software integration. I am seeking junior AI/ML and Computer Vision Engineer opportunities.
+## Tech stack
 
-## Technical focus
-
-| Area | Tools and practices |
+| Area | Tools |
 |---|---|
-| Applied ML | Python, NumPy, pandas, scikit-learn, preprocessing pipelines, cross-validation, baseline comparison |
-| Computer vision | OpenCV, YOLO, pretrained face embeddings, video processing, inference optimization |
-| Deployment and systems | Linux, Git, MQTT, RTSP input, Raspberry Pi, C/C++, ESP32/STM32 integration |
+| Languages | Python, SQL, C/C++ |
+| Backend | FastAPI, Flask, REST APIs, PostgreSQL, SQLAlchemy, Alembic, JWT auth |
+| Machine learning | scikit-learn, pandas, NumPy, Random Forest, gradient boosting, GroupKFold cross-validation |
+| Computer vision and GenAI | OpenCV, YOLOv8, RAG (BM25 retrieval), IBM watsonx.ai API |
+| Testing and DevOps | pytest, Docker, Docker Compose, GitHub Actions, Linux, Git |
 
-## Featured engineering projects
+## Featured projects
 
-| Project | Technical evidence | Scope |
+| Project | What it shows | Stack |
 |---|---|---|
-| [Edge AI Wildlife Surveillance](https://github.com/PrashantSinghpns/edge-ai-wildlife-surveillance) | Modular capture/inference pipeline, event policy, validated JSON events, MQTT health and detection telemetry, tests and CI | Independent portfolio reconstruction; hardware/model benchmarking pending |
-| [Assistive Vision Smart Glasses](https://github.com/PrashantSinghpns/assistive-vision-smart-glasses) | Face enrollment and matching, unknown rejection, QR decoding, bounded speech worker, held-out matching evaluator | Academic team reference implementation; sensor integration and original-hardware validation pending |
+| [**Vehicle Parts Inventory API**](https://github.com/PrashantSinghpns/parts-inventory-api) | 30-endpoint REST API on 8 PostgreSQL tables. Transactional, row-locked stock updates with an audit log; JWT roles; 77 tests at 98% coverage, including a concurrency test | FastAPI, PostgreSQL, SQLAlchemy, Docker, GitHub Actions |
+| [**RAG Document QA Service**](https://github.com/PrashantSinghpns/rag-document-qa-chatbot) | PDF question answering with page-level citations, served as a Flask REST API and a Gradio UI. 28 tests at 98% coverage; CI builds and queries the Docker image | Flask, Gunicorn, BM25, pypdf, Docker |
+| [**Turbofan Remaining Useful Life**](https://github.com/PrashantSinghpns/turbofan-rul-prediction) | Predictive maintenance on NASA C-MAPSS. Capped RUL labels and engine-grouped CV cut test RMSE from 31.25 to 18.25 cycles (R² 0.43 → 0.81) | scikit-learn, pandas, GitHub Actions |
+| [**Edge AI Wildlife Surveillance**](https://github.com/PrashantSinghpns/edge-ai-wildlife-surveillance) | Camera → YOLOv8 → event policy → MQTT pipeline for Raspberry Pi, with tests and CI. An independent reconstruction of my industry work, with no employer code | Python, OpenCV, YOLOv8, MQTT, RTSP |
 
-## Reproducible ML projects
+## More work
 
-| Project | Main technical contribution |
-|---|---|
-| [Ford Price Prediction](https://github.com/PrashantSinghpns/ford-price-prediction) | Training-only CV model selection, tabular preprocessing, regression baselines, pipeline export and batch inference |
-| [Insurance Cost Regression](https://github.com/PrashantSinghpns/insurance-cost-regression) | Charge prediction with CV-selected regressors, MAE/RMSE/R2, data validation and dataset fingerprinting |
-| [Titanic Survival Classification](https://github.com/PrashantSinghpns/titanic-survival-classification) | Target-proxy exclusion, stratified CV, ROC-AUC/F1 evaluation, deployable preprocessing/model pipeline |
-| [Heart Disease Prediction](https://github.com/PrashantSinghpns/heart-disease-prediction) | Educational KNN/Streamlit app, consistent training/inference preprocessing and input contract checks |
-| [Clustering Algorithms Showcase](https://github.com/PrashantSinghpns/clustering-algorithms-showcase) | Silhouette-based K selection, K-Means/DBSCAN comparison, noise handling and eps sensitivity |
-| [PCA Dimensionality Reduction](https://github.com/PrashantSinghpns/pca-dimensionality-reduction) | Reusable scaler/PCA projection, explained variance, component weights and reconstruction diagnostics |
+- **Machine learning practice:** [Heart Disease (live Streamlit app)](https://github.com/PrashantSinghpns/heart-disease-prediction) · [Ford Price](https://github.com/PrashantSinghpns/ford-price-prediction) · [Insurance Cost](https://github.com/PrashantSinghpns/insurance-cost-regression) · [Titanic](https://github.com/PrashantSinghpns/titanic-survival-classification) · [Clustering](https://github.com/PrashantSinghpns/clustering-algorithms-showcase) · [PCA](https://github.com/PrashantSinghpns/pca-dimensionality-reduction). Each one has tests and CI.
+- **QA and testing:** [Employee Benefits QA](https://github.com/PrashantSinghpns/employee-benefits-qa) (Flask + SQLite, 106 CI tests) · [OrangeHRM QA](https://github.com/PrashantSinghpns/orangehrm-qa) (manual cases and Selenium)
+- **Embedded systems:** [STM32 Firmware Driver Pack](https://github.com/PrashantSinghpns/STM32-Firmware-Driver-Pack) · [ESP32 Motion Detection](https://github.com/PrashantSinghpns/ESP32-Motion-Detection-System) · [Smart Heater Control](https://github.com/PrashantSinghpns/Smart-heater-Control-System)
+- **Academic:** [Assistive Vision Smart Glasses](https://github.com/PrashantSinghpns/AI-Assistive-Vision-Smart-Glasses), a team project on face recognition and QR decoding for visually impaired users
 
-Each repository documents its implementation, commands, evaluation boundaries, and remaining work. Synthetic demonstrations and historical model scores are identified separately from verified deployment evidence.
+## Experience
 
-## Experience and education
+**Software Engineer, Valiance Analytics, Noida** · Aug 2025 – Jan 2026
+Integrated fine-tuned YOLOv8 models into Python/OpenCV pipelines for wildlife and intrusion detection on Raspberry Pi. Built RTSP camera workflows, tuned inference for low-memory devices, and supported field testing and deployment.
 
-**Embedded Software Engineer Intern, Valiance Analytics Pvt. Ltd. — Aug 2025 to Jan 2026**  
-Worked on edge camera systems for wildlife monitoring and intrusion detection using Python, OpenCV, YOLOv8, Raspberry Pi/Linux, and RTSP. Supported integration, debugging, testing, and field deployment with MCU and sensor hardware.
-
-**ASIC Design Flow Intern, NIELIT — Aug 2024 to Oct 2024**  
-Completed RTL-to-GDSII exercises and timing analysis with Verilog, Yosys, OpenSTA, and Magic.
-
-**B.Tech, Electronics and Communication Engineering — JSS Academy of Technical Education, Noida, 2025**
+**Design Flow Intern, NIELIT, Noida** · Aug 2024 – Oct 2024
+RTL-to-GDSII flows and static timing analysis with Verilog and EDA tools.
 
 ## Contact
 
-- [LinkedIn](https://www.linkedin.com/in/prashant-s-559a622b8)
-- [GitHub](https://github.com/PrashantSinghpns)
-- Email: [prashantwrk82@gmail.com](mailto:prashantwrk82@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/prashant-s-559a622b8) · [Email](mailto:prashantwrk82@gmail.com)
