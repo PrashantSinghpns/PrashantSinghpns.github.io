@@ -1,7 +1,9 @@
 # Hi, I'm Prashant Singh
 
-**Python developer working across backend APIs and applied machine learning.**
-B.Tech in Electronics and Communication Engineering (2025). I build tested, containerised Python services and ML pipelines, and I've shipped computer vision on Raspberry Pi/Linux in industry. Open to **Python developer, AI/ML and computer vision roles**.
+**AI/ML Engineer: Computer Vision, Edge AI & Python Backend**
+B.Tech in Electronics and Communication Engineering (2025). I build tested, containerised Python services and ML pipelines, and I've shipped computer vision on Raspberry Pi/Linux in industry. Open to **AI/ML, Computer Vision and Python roles**. Available immediately.
+
+[View résumé](./resume.html)
 
 ## Tech stack
 
@@ -31,7 +33,7 @@ B.Tech in Electronics and Communication Engineering (2025). I build tested, cont
 
 ## Experience
 
-**Software Engineer, Valiance Analytics, Noida** · Aug 2025 – Jan 2026
+**Embedded Software Engineer (Internship), Valiance Analytics Pvt Ltd, Noida** · Aug 2025 – Jan 2026
 Integrated fine-tuned YOLOv8 models into Python/OpenCV pipelines for wildlife and intrusion detection on Raspberry Pi. Built RTSP camera workflows, tuned inference for low-memory devices, and supported field testing and deployment.
 
 **Design Flow Intern, NIELIT, Noida** · Aug 2024 – Oct 2024
