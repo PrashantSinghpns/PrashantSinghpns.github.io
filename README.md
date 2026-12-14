@@ -28,6 +28,16 @@ The portfolio includes searchable projects, category filters, and project detail
 | <img src="images/wildlife.webp" alt="YOLOv8 edge inference and MQTT telemetry" width="210"> | [**Edge AI Wildlife Surveillance**](https://github.com/PrashantSinghpns/edge-ai-wildlife-surveillance) | Camera → YOLOv8 → event policy → MQTT pipeline for Raspberry Pi, with tests and CI. The public repo is an independent reconstruction | Python, OpenCV, YOLOv8, MQTT, RTSP |
 | <img src="images/glasses.webp" alt="Face matching, QR decoding, and speech" width="210"> | [**AI Assistive Vision Smart Glasses**](https://github.com/PrashantSinghpns/AI-Assistive-Vision-Smart-Glasses) | Academic team project using a camera for enrolled-face matching and QR decoding with spoken feedback | Raspberry Pi, OpenCV, dlib, PyZbar, eSpeak |
 
+## Embedded firmware
+
+| Illustration | Project | What it shows | Stack |
+|---|---|---|---|
+| <img src="images/stm32-drivers.png" alt="STM32 driver and HAL layers connect applications to GPIO, UART, I²C, SPI and ADC peripherals." width="210"> | [**STM32 Firmware Driver Pack**](https://github.com/PrashantSinghpns/STM32-Firmware-Driver-Pack) | Reusable Embedded C wrappers for GPIO, UART, I²C, SPI and ADC, with a separate circular DMA example. | STM32F4, C, STM32Cube HAL, ADC / DMA |
+| <img src="images/esp32-motion.png" alt="A PIR sensor signals an ESP32 to activate an LED and buzzer and publish an optional MQTT event." width="210"> | [**ESP32 Motion Detection System**](https://github.com/PrashantSinghpns/ESP32-Motion-Detection-System) | PIR motion detection with a five-second LED and buzzer alert and optional MQTT event publishing. | ESP32, C++, FreeRTOS, MQTT |
+| <img src="images/esp32-thermostat.png" alt="DHT22 feeds an ESP32, which controls a simulated relay, demand bar, LCD and buzzer." width="210"> | [**Smart Heater Control System**](https://github.com/PrashantSinghpns/Smart-heater-Control-System) | An ESP32 thermostat simulation with separate heating and cooling thresholds, an LCD, and fault alarms. | ESP32, C++, FreeRTOS, DHT22 |
+
+Firmware builds and host tests pass in GitHub Actions. The thermostat is a simulation, and hardware validation for the motion detector and driver examples is pending.
+
 ## Preview locally
 
 Clone this repository and open `index.html` in a browser. The site uses HTML, CSS, and JavaScript, so there is no build step. Project illustrations are bundled in `images/`.
@@ -36,7 +46,6 @@ Clone this repository and open `index.html` in a browser. The site uses HTML, CS
 
 - **Machine learning practice:** [Heart Disease (live Streamlit app)](https://github.com/PrashantSinghpns/heart-disease-prediction) · [Ford Price](https://github.com/PrashantSinghpns/ford-price-prediction) · [Insurance Cost](https://github.com/PrashantSinghpns/insurance-cost-regression) · [Titanic](https://github.com/PrashantSinghpns/titanic-survival-classification) · [Clustering](https://github.com/PrashantSinghpns/clustering-algorithms-showcase) · [PCA](https://github.com/PrashantSinghpns/pca-dimensionality-reduction). Each one has tests and CI.
 - **QA and testing:** [Employee Benefits QA](https://github.com/PrashantSinghpns/employee-benefits-qa) (Flask + SQLite, 106 CI tests) · [OrangeHRM QA](https://github.com/PrashantSinghpns/orangehrm-qa) (manual cases and Selenium)
-- **Embedded systems:** [STM32 Firmware Driver Pack](https://github.com/PrashantSinghpns/STM32-Firmware-Driver-Pack) · [ESP32 Motion Detection](https://github.com/PrashantSinghpns/ESP32-Motion-Detection-System) · [Smart Heater Control](https://github.com/PrashantSinghpns/Smart-heater-Control-System)
 
 ## Experience
 
